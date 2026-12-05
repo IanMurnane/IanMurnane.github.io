@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", function() {
         }
     });
 
-    fetch('apps.json')
+    fetch('apps.json?v=20261205')
         .then(response => response.json())
         .then(data => {
             const appsContainer = document.getElementById('apps-container');
