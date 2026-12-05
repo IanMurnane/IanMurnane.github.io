@@ -183,11 +183,28 @@ footer {
 /* Colorful Active Hover States */
 .icon-link.play-active:hover { color: #2563eb; }
 .icon-link.ios-active:hover { color: #000000; }
+.icon-link.pubdev-active:hover { color: #0175C2; }
+.icon-link.itch-active:hover { color: #FA5C5C; }
 .icon-link.discord-active { color: #6b7280; }
 .icon-link.discord-active:hover { color: #4752C4; filter: brightness(1.1); }
 .icon-link.doc-link:hover { color: #2563eb; }
 
 /* Disabled / Unavailable State */
+.app-card.disabled {
+    filter: grayscale(100%);
+    opacity: 0.55;
+    pointer-events: none;
+}
+
+.app-card.disabled:hover {
+    transform: none;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.app-card.disabled:hover img.screenshot {
+    transform: none;
+}
+
 .icon-link.disabled {
     color: #b2b6bc;
     pointer-events: none;

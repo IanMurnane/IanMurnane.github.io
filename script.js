@@ -19,18 +19,43 @@ document.addEventListener("DOMContentLoaded", function() {
             data.apps.forEach(app => {
                 const appCard = document.createElement('div');
                 appCard.classList.add('app-card');
+                if (app.disabled) {
+                    appCard.classList.add('disabled');
+                }
 
                 const logoPath = `pics/logos/${app.filename}.png`;
                 const screenshotPath = `pics/screenshots/${app.filename}.jpeg`;
                 const privacyPolicyPath = `policies/privacy/${app.filename}.html`;
                 const tosPath = `policies/tos/${app.filename}.html`;
 
-                // Set up the disabled vs active states for the icons
-                const playLink = app.googlePlay ? `<a href="${app.googlePlay}" target="_blank" class="icon-link play-active" title="Google Play Store"><i class="fab fa-google-play"></i></a>` : `<a href="#" class="icon-link disabled" title="Not available on Android"><i class="fab fa-google-play"></i></a>`;
+                // Only render links that have a target URL
+                const playLink = app.googlePlay
+                    ? `<a href="${app.googlePlay}" target="_blank" class="icon-link play-active" title="Google Play Store"><i class="fab fa-google-play"></i></a>`
+                    : '';
 
-                const iosLink = app.appleStore ? `<a href="${app.appleStore}" target="_blank" class="icon-link ios-active" title="Apple App Store"><i class="fab fa-apple"></i></a>` : `<a href="#" class="icon-link disabled" title="Not available on iOS"><i class="fab fa-apple"></i></a>`;
+                const iosLink = app.appleStore
+                    ? `<a href="${app.appleStore}" target="_blank" class="icon-link ios-active" title="Apple App Store"><i class="fab fa-apple"></i></a>`
+                    : '';
 
-                const discordLink = app.discordLink ? `<a href="${app.discordLink}" target="_blank" class="icon-link discord-active" title="Discord Community"><i class="fab fa-discord"></i></a>` : '';
+                const pubDevLink = app.pubDev
+                    ? `<a href="${app.pubDev}" target="_blank" class="icon-link pubdev-active" title="pub.dev Package"><i class="fas fa-cube"></i></a>`
+                    : '';
+
+                const itchLink = app.itchIo
+                    ? `<a href="${app.itchIo}" target="_blank" class="icon-link itch-active" title="itch.io (Windows / macOS / Linux)"><i class="fab fa-itch-io"></i></a>`
+                    : '';
+
+                const showPolicies = app.hasPolicies !== false;
+                const privacyLink = showPolicies
+                    ? `<a href="${privacyPolicyPath}" target="_blank" class="icon-link doc-link" title="Privacy Policy"><i class="fas fa-shield-alt"></i></a>`
+                    : '';
+                const tosLink = showPolicies
+                    ? `<a href="${tosPath}" target="_blank" class="icon-link doc-link" title="Terms of Service"><i class="fas fa-file-alt"></i></a>`
+                    : '';
+
+                const discordLink = app.discordLink
+                    ? `<a href="${app.discordLink}" target="_blank" class="icon-link discord-active" title="Discord Community"><i class="fab fa-discord"></i></a>`
+                    : '';
 
                 appCard.innerHTML = `
                     <img src="${screenshotPath}" alt="${app.title} Screenshot" class="screenshot">
@@ -46,10 +71,12 @@ document.addEventListener("DOMContentLoaded", function() {
                             <div class="dock-left">
                                 ${playLink}
                                 ${iosLink}
+                                ${pubDevLink}
+                                ${itchLink}
                             </div>
                             <div class="dock-right">
-                                <a href="${privacyPolicyPath}" target="_blank" class="icon-link doc-link" title="Privacy Policy"><i class="fas fa-shield-alt"></i></a>
-                                <a href="${tosPath}" target="_blank" class="icon-link doc-link" title="Terms of Service"><i class="fas fa-file-alt"></i></a>
+                                ${privacyLink}
+                                ${tosLink}
                                 ${discordLink}
                             </div>
                         </div>

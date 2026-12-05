@@ -1,11 +1,18 @@
 {
   "apps": [
     {
+      "title": "Blocky's Last Stand",
+      "filename": "blocky",
+      "description": "An action-packed platformer game for Windows, macOS, and Linux on itch.io.",
+      "itchIo": "https://apparcadestudios.itch.io/blocky",
+      "hasPolicies": false,
+      "discordLink": "https://discord.gg/mNDANcde"
+    },
+    {
       "title": "ATM Rewards",
       "filename": "atmrewards",
       "description": "Earn rewards by playing daily! Watch ads and complete challenges.",
-      "googlePlay": "https://play.google.com/store/apps/details?id=com.apparcadestudios.atmrewards",
-      "appleStore": "",
+      "disabled": true,
       "discordLink": "https://discord.gg/mNDANcde"
     },
     {
@@ -13,7 +20,7 @@
       "filename": "onelinelogger",
       "description": "A simple, zero-config remote logging utility for Flutter. Send logs from your user's devices to a central dashboard with a single line of code.",
       "googlePlay": "https://play.google.com/store/apps/details?id=com.apparcadestudios.onelinelogger",
-      "appleStore": "",
+      "pubDev": "https://pub.dev/packages/one_line_logger",
       "discordLink": "https://discord.gg/mNDANcde"
     },
     {
@@ -21,7 +28,6 @@
       "filename": "adrevenueexplorer",
       "description": "Ad Revenue Explorer helps developers, publishers, and the curious understand how mobile ad revenue varies across countries and ad formats.",
       "googlePlay": "https://play.google.com/store/apps/details?id=com.apparcadestudios.ad_revenue",
-      "appleStore": "",
       "discordLink": "https://discord.gg/mNDANcde"
     },
     {
@@ -29,7 +35,6 @@
       "filename": "secureplayer",
       "description": "A simple reliable, local and secure file and media manager.",
       "googlePlay": "https://play.google.com/store/apps/details?id=com.apparcadestudios.secureplayer",
-      "appleStore": "",
       "discordLink": "https://discord.gg/mNDANcde"
     },
     {
@@ -37,7 +42,6 @@
       "filename": "akibear",
       "description": "Infinite AI generated short anime-inspired stories",
       "googlePlay": "https://play.google.com/store/apps/details?id=io.bitbucket.imurnane.storybearai.anime",
-      "appleStore": "",
       "discordLink": "https://discord.gg/mNDANcde"
     },
     {
@@ -45,7 +49,6 @@
       "filename": "babysnooze",
       "description": "Gentle music to help your baby sleep peacefully",
       "googlePlay": "https://play.google.com/store/apps/details?id=io.bitbucket.imurnane.chillax.babysnooze",
-      "appleStore": "",
       "discordLink": "https://discord.gg/mNDANcde"
     },
     {
@@ -53,7 +56,6 @@
       "filename": "chillax",
       "description": "Enjoy relaxing offline music with Chillax. Your music player for relaxation.",
       "googlePlay": "https://play.google.com/store/apps/details?id=io.bitbucket.imurnane.chillax.chillax",
-      "appleStore": "",
       "discordLink": "https://discord.gg/mNDANcde"
     },
     {
@@ -61,7 +63,6 @@
       "filename": "dontblate",
       "description": "Stay on track with reminders and countdowns.",
       "googlePlay": "https://play.google.com/store/apps/details?id=io.bitbucket.imurnane.dont_be_late",
-      "appleStore": "",
       "discordLink": "https://discord.gg/mNDANcde"
     },
     {
@@ -69,7 +70,6 @@
       "filename": "quicksleep",
       "description": "Calm offline music to help you sleep.",
       "googlePlay": "https://play.google.com/store/apps/details?id=io.bitbucket.imurnane.chillax.quicksleep",
-      "appleStore": "",
       "discordLink": "https://discord.gg/mNDANcde"
     },
     {
@@ -77,7 +77,6 @@
       "filename": "storybear",
       "description": "Create and enjoy AI-generated stories.",
       "googlePlay": "https://play.google.com/store/apps/details?id=io.bitbucket.imurnane.storybearai",
-      "appleStore": "",
       "discordLink": "https://discord.gg/mNDANcde"
     },
     {
@@ -85,7 +84,6 @@
       "filename": "storycub",
       "description": "Create and enjoy AI-generated stories for children.",
       "googlePlay": "https://play.google.com/store/apps/details?id=io.bitbucket.imurnane.storybearai.kid",
-      "appleStore": "",
       "discordLink": "https://discord.gg/mNDANcde"
     },
     {
@@ -93,7 +91,6 @@
       "filename": "storyfable",
       "description": "Infinite AI generated short stories for adults.",
       "googlePlay": "https://play.google.com/store/apps/details?id=io.bitbucket.imurnane.storybearai.adult",
-      "appleStore": "",
       "discordLink": "https://discord.gg/mNDANcde"
     }
   ]

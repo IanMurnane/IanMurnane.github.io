@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Tasker</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f7f7f7;
+            color: #333;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+        }
+
+        h1 {
+            font-size: 2em;
+            color: #444;
+            margin-bottom: 8px;
+        }
+
+        h2 {
+            font-size: 1.5em;
+            margin-top: 24px;
+            color: #555;
+        }
+
+        h3 {
+            margin-top: 18px;
+            color: #666;
+        }
+
+        p {
+            margin: 10px 0;
+        }
+
+        ul {
+            padding-left: 22px;
+        }
+
+        li {
+            margin: 6px 0;
+        }
+
+        .last-updated {
+            color: #888;
+            font-size: 0.9em;
+        }
+
+        .contact-info {
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #e5e5e5;
+            margin: 24px 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Privacy Policy - Tasker</h1>
+    <p class="last-updated">Last Updated: December 5, 2026</p>
+
+    <p>
+        Welcome to <strong>Tasker</strong>, provided by App Arcade Studios. Your privacy is important to us.
+        This Privacy Policy explains how Tasker operates, what data is stored on your device, what permissions are used, and how integrated third-party services handle information.
+    </p>
+
+    <hr>
+
+    <h2>1. App Purpose and Privacy Approach</h2>
+    <p>
+        Tasker is a task manager, countdown tracker, and calendar planner designed to help you organize your schedule and reminders.
+    </p>
+    <p>
+        Tasker is built with a local-first approach: no account registration or login is required, and your tasks and preferences are stored directly on your device.
+    </p>
+
+    <hr>
+
+    <h2>2. Information Stored Locally on Your Device</h2>
+    <p>
+        All core user data created in Tasker is stored locally on your device using local app storage. This includes:
+    </p>
+    <ul>
+        <li>Tasks, titles, notes, due dates, times, categories, and completion status</li>
+        <li>Countdown items and app preferences (such as theme or notification settings)</li>
+        <li>External calendar feed URLs you choose to add</li>
+    </ul>
+    <p>
+        If you use the backup export or import feature, backup data is generated or read locally in JSON format under your control.
+        <strong>We do not upload, collect, or store your tasks or personal schedule on developer-operated servers.</strong>
+    </p>
+
+    <hr>
+
+    <h2>3. External Calendar Feeds (ICS)</h2>
+    <p>
+        Tasker allows you to optionally subscribe to external calendar feeds via <code>.ics</code> URLs.
+    </p>
+    <p>
+        When you add or refresh an external calendar feed, your device makes a direct network request to the URL you provided.
+        We do not intercept, log, or store your calendar URLs or calendar event contents on our servers. Any access to external calendar URLs is subject to the privacy practices of the respective calendar provider.
+    </p>
+
+    <hr>
+
+    <h2>4. Device Permissions</h2>
+    <p>Tasker requests only the permissions needed for its core functionality:</p>
+    <ul>
+        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used solely to display scheduled local task reminders on your device.</li>
+        <li><strong>Run at Startup &amp; Vibration (<code>RECEIVE_BOOT_COMPLETED</code>, <code>VIBRATE</code>):</strong> Used to reschedule your local task reminders after a device restart and provide vibration alerts for notifications.</li>
+        <li><strong>Internet Access (<code>INTERNET</code>):</strong> Used to fetch user-configured external <code>.ics</code> calendar feeds, display advertisements, and send minimal operational diagnostics or optional user feedback.</li>
+    </ul>
+
+    <hr>
+
+    <h2>5. Operational Diagnostics and User Feedback</h2>
+    <p>
+        To maintain app stability and fix critical bugs, Tasker collects limited operational and diagnostic information (via <code>OneLineLogger</code>).
+    </p>
+    <ul>
+        <li>App startup events</li>
+        <li>Critical internal error reports (error type, message, and a short stack trace)</li>
+        <li>Basic technical metadata (such as device model and operating system version)</li>
+    </ul>
+    <p>
+        User-entered task contents, routine validation errors, and external calendar URLs are not included in diagnostic logs.
+    </p>
+
+    <h3>Optional In-App Feedback</h3>
+    <p>
+        If you choose to submit feedback through the in-app review/feedback prompt, the message you enter is transmitted to our logging service so we can review your feedback and improve the app.
+    </p>
+
+    <hr>
+
+    <h2>6. Advertising and Third-Party Services</h2>
+    <p>
+        Tasker displays advertisements (such as native and banner ads) through third-party advertising networks, specifically <strong>Google Mobile Ads (AdMob)</strong>, to support ongoing development.
+    </p>
+    <p>
+        Advertising providers may collect and process information in accordance with their own privacy policies and applicable laws, including:
+    </p>
+    <ul>
+        <li>IP address and approximate location</li>
+        <li>Device information and operating system version</li>
+        <li>Advertising identifiers (where available)</li>
+        <li>Ad interaction and consent preferences</li>
+    </ul>
+    <p>
+        Where required by law (such as under GDPR), you may be presented with a consent choice regarding personalised advertising.
+        <strong>Your local tasks, reminders, and calendar data are never shared with advertising networks.</strong>
+    </p>
+
+    <hr>
+
+    <h2>7. Data Retention and Deletion</h2>
+    <p>
+        Your tasks, settings, and external calendar sources remain on your device until you delete them within the app, clear the app's data, or uninstall Tasker.
+        Diagnostic logs and submitted feedback are retained only as long as necessary for troubleshooting and product improvement.
+    </p>
+
+    <hr>
+
+    <h2>8. Children’s Privacy</h2>
+    <p>
+        Tasker is not directed toward children under the age of 13. We do not knowingly collect personal information from children.
+        If you believe personal information has been provided unintentionally, please contact us so we can address it.
+    </p>
+
+    <hr>
+
+    <h2>9. Changes to This Privacy Policy</h2>
+    <p>
+        We may update this Privacy Policy from time to time to reflect operational, legal, or product changes.
+        The latest version will always be published here with an updated revision date.
+    </p>
+
+    <hr>
+
+    <h2>10. Contact Information</h2>
+    <p>
+        If you have any questions or concerns about this Privacy Policy or Tasker, please contact:
+    </p>
+    <p class="contact-info">
+        support@apparcadestudios.com<br>
+        Düsseldorf, Germany
+    </p>
+
+</div>
+
+</body>
+</html>
