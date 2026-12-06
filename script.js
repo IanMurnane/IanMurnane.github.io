@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", function() {
         }
     });
 
-    fetch('apps.json?v=20261205')
+    fetch('apps.json?v=20261206')
         .then(response => response.json())
         .then(data => {
             const appsContainer = document.getElementById('apps-container');
@@ -45,6 +45,10 @@ document.addEventListener("DOMContentLoaded", function() {
                     ? `<a href="${app.itchIo}" target="_blank" class="icon-link itch-active" title="itch.io (Windows / macOS / Linux)"><i class="fab fa-itch-io"></i></a>`
                     : '';
 
+                const webPlayLink = app.webPlay
+                    ? `<a href="${app.webPlay}" target="_blank" class="icon-link webplay-active" title="Play Web Demo"><i class="fas fa-gamepad"></i></a>`
+                    : '';
+
                 const showPolicies = app.hasPolicies !== false;
                 const privacyLink = showPolicies
                     ? `<a href="${privacyPolicyPath}" target="_blank" class="icon-link doc-link" title="Privacy Policy"><i class="fas fa-shield-alt"></i></a>`
@@ -73,6 +77,7 @@ document.addEventListener("DOMContentLoaded", function() {
                                 ${iosLink}
                                 ${pubDevLink}
                                 ${itchLink}
+                                ${webPlayLink}
                             </div>
                             <div class="dock-right">
                                 ${privacyLink}

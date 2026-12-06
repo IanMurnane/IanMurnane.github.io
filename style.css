@@ -185,6 +185,7 @@ footer {
 .icon-link.ios-active:hover { color: #000000; }
 .icon-link.pubdev-active:hover { color: #0175C2; }
 .icon-link.itch-active:hover { color: #FA5C5C; }
+.icon-link.webplay-active:hover { color: #10b981; }
 .icon-link.discord-active { color: #6b7280; }
 .icon-link.discord-active:hover { color: #4752C4; filter: brightness(1.1); }
 .icon-link.doc-link:hover { color: #2563eb; }
